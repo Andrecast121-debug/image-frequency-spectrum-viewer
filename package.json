@@ -1,0 +1,12 @@
+{
+  "name": "image-frequency-spectrum-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compute a radial frequency profile of an image's 2D Fourier spectrum, the feature behind many GAN and deepfake artefact studies.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
